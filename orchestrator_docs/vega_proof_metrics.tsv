@@ -1,0 +1,8 @@
+timestamp	loop_id	metric	baseline	target_day_7	current	status	notes
+2026-05-27T00:00:00-07:00	vega-001	guardrail_clean	0	1	1	pass	No live trades, no spend, no external outreach, no secret exposure, no guaranteed-profit claims.
+2026-05-27T00:00:00-07:00	vega-001	local_offer_artifacts_created	0	3	5	pass	Created thesis, offer one-pager, proof metrics ledger, audit checklist, and sample local audit.
+2026-05-27T00:00:00-07:00	vega-001	source_backed_evidence_links	0	3	4	pass	Used local docs plus public Karpathy autoresearch, OWASP, and NIST sources.
+2026-05-27T00:00:00-07:00	vega-001	external_outreach_sent	0	0	0	pass	External validation requires human approval first.
+2026-05-27T00:00:00-07:00	vega-002	audit_checklist_created	0	1	1	pass	Converted signed_run_artifact_spec.md into a buyer-facing audit checklist.
+2026-05-27T00:00:00-07:00	vega-002	sample_local_audit_created	0	1	1	pass	Scored the local autoresearch workspace as 24/40 partial readiness.
+2026-05-27T00:00:00-07:00	vega-003	qualified_external_signals	0	3	0	blocked	Blocked by no-contact guardrail until explicit approval.

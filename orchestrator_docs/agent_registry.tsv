@@ -1,0 +1,4 @@
+created_at	agent_name	tool_nickname	agent_id	lane	status	strategic_target	primary_output
+2026-05-27T11:09:49-07:00	Aurora	Gauss	019e6aa0-39e8-7b20-a6da-22d2ca244af7	content_monetization	running	$1B long-horizon value target	content/assets/audience/monetization report
+2026-05-27T11:09:49-07:00	Borealis	James	019e6aa0-4dce-74c1-9870-def4fc508d41	growth_distribution	running	$1B long-horizon value target	growth/distribution/partnership report
+2026-05-27T11:09:49-07:00	Caldera	Huygens	019e6aa0-61ba-76c0-b82c-e7d6ff19c9ca	agent_oversight	running	$1B long-horizon value target	operating model/metrics/governance report

@@ -1,0 +1,10 @@
+date	agent	loop_id	metric	baseline	target_7_day	source	status	next_action
+2026-05-27	Solstice	L1	verified_market_sources_count	4	>=3	Web inspection of Gartner McKinsey Deloitte	pass	Use source-backed claims in the offer page
+2026-05-27	Solstice	L1	external_contacts_made_by_agent	0	0	Guardrail	pass	Keep validation passive until human approval
+2026-05-27	Solstice	L2	orchestrator_docs_count	13	>=10	Local file inventory	pass	Map docs to product modules
+2026-05-27	Solstice	L2	reusable_source_assets_count	5	>=5	Local file inventory	pass	Convert assets into sample audit sections
+2026-05-27	Solstice	L2	loop_events_available	12	>=10	Local TSV inspection	pass	Use loop events as sample ledger evidence
+2026-05-27	Solstice	L3	offer_one_pager_created	0	1	New artifact needed	active	Create offers\agent_experiment_control_audit_one_pager.md
+2026-05-27	Solstice	L3	sample_audit_created	0	1	New artifact needed	active	Create reports\sample_agent_experiment_control_audit_2026-05-27.md
+2026-05-27	Solstice	L4	artifact_schema_created	0	1	New artifact needed	active	Create templates\agent_run_artifact.schema.json
+2026-05-27	Solstice	L4	guaranteed_profit_claims	0	0	Guardrail	pass	Keep all revenue and trading language non-guaranteed
